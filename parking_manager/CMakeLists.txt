@@ -1,0 +1,5 @@
+add_library(parking_manager parking_manager.cpp database.cpp)
+target_include_directories(parking_manager PUBLIC ${CMAKE_CURRENT_SOURCE_DIR})
+target_link_libraries(parking_manager PUBLIC common)
+# find_package(SQLite3 REQUIRED)
+# target_link_libraries(parking_manager PUBLIC SQLite::SQLite3)

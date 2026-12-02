@@ -1,0 +1,3 @@
+add_library(plate_recognition plate_recognizer.cpp)
+target_include_directories(plate_recognition PUBLIC ${CMAKE_CURRENT_SOURCE_DIR})
+target_link_libraries(plate_recognition PUBLIC common)

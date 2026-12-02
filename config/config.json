@@ -1,0 +1,8 @@
+{
+  "total_capacity": 100,
+  "server": {
+    "host": "127.0.0.1",
+    "port": 8080
+  },
+  "model_path": "plate_recognition/models/"
+}

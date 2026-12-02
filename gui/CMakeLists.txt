@@ -1,0 +1,5 @@
+# find_package(Qt5 COMPONENTS Widgets REQUIRED)
+# set(CMAKE_AUTOMOC ON)
+# set(CMAKE_AUTOUIC ON)
+# add_executable(parking_gui mainwindow.cpp mainwindow.ui)
+# target_link_libraries(parking_gui PRIVATE Qt5::Widgets)
